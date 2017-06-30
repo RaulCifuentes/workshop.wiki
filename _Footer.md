@@ -1,6 +1,5 @@
 :bowtie:
 :smile:
-:simple_smile:
 :laughing:
 :blush:
 :smiley:
